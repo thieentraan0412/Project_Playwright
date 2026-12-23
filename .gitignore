@@ -1,0 +1,13 @@
+# Node / Playwright
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+allure-results/
+allure-report/
+
+# Phiên đăng nhập và biến môi trường (không commit)
+.auth/
+.env
+.env.*
+!.env.example
